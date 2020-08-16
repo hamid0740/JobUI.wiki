@@ -5,7 +5,7 @@
 2. Added Return to the MainMenu in MyJobInfoUI
 ## JobUI v2.3.3 Changelogs:
 1. Fixed [#3](https://github.com/hamid0740/JobUI/issues/3)
-# JobUI v2.3.2
+# JobUI v2.3.2 Changelogs:
 1. Added Job Modes: Goal Mode & Simple Mode
 2. Added 4 new permissions to prevent increasing the progress of a Goal Mode Job in a "Build & Mine Protected World"
 3. Changed the NoPerm PopUps to earn to Messages
@@ -17,7 +17,7 @@
 9. Added Return to the MainUI button in JobsListUI
 
 All of the new Messages, Texts, PopUps & Buttons can be edited in plugin_data/JobUI/messages.yml
-# JobUI v2.2.0
+# JobUI v2.2.0 Changelogs:
 1. Added 2 new MissionTypes: Hunter & Murderer
 2. Added permission for each job that you can edit them and made the "jobui.command.job" permission default to "true" and added a permission to let players use every job "jobui.job.*"
 3. Added info for each job that you can edit them and changed the JobsInfoUI to MyJobInfoUI

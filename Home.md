@@ -1,5 +1,5 @@
 ## JobUI v2.3.6 Changelogs:
-1. Added some forgotten messages in `messages.yml`
+1. Added some missing messages in `messages.yml`
 ## JobUI v2.3.5 Changelogs:
 1. Fixed [#5](https://github.com/hamid0740/JobUI/issues/5)
 ## JobUI v2.3.4 Changelogs:
